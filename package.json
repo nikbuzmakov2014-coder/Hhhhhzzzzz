@@ -1,2 +1,0 @@
-{ "name": "dust-op", "version": "1.0.0", "private": true,
-  "dependencies": { "@capacitor/android": "^6.1.2", "@capacitor/cli": "^6.1.2", "@capacitor/core": "^6.1.2" } }
